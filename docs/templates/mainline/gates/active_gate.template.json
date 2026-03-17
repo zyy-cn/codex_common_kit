@@ -1,0 +1,9 @@
+{
+  "active_scientific_gate": "{{INITIAL_ACTIVE_SCIENTIFIC_GATE_ID}}",
+  "active_engineering_gates": {{INITIAL_ACTIVE_ENGINEERING_GATE_IDS_JSON}},
+  "evidence_tier": "{{INITIAL_EVIDENCE_TIER}}",
+  "formal_standard_version": "{{INITIAL_ACTIVE_GATE_VERSION}}",
+  "active_gate_version": "{{INITIAL_ACTIVE_GATE_VERSION}}",
+  "reentry_condition": "{{INITIAL_REENTRY_CONDITION}}",
+  "notes": ""
+}

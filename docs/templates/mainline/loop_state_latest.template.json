@@ -1,0 +1,22 @@
+{
+  "generated_at": "not-yet-generated",
+  "source_digest": "not-yet-generated",
+  "state_version": "not-yet-generated",
+  "active_gate": "not-yet-generated",
+  "active_gate_id": "not-yet-generated",
+  "active_gate_file": "not-yet-generated",
+  "active_gate_version": "not-yet-generated",
+  "gate_registry_version": "not-yet-generated",
+  "active_scientific_gate": "not-yet-generated",
+  "evidence_tier": "not-yet-generated",
+  "scientific_status": "not-yet-generated",
+  "engineering_status": "not-yet-generated",
+  "overall_status": "not-yet-generated",
+  "blocker_summary": "not-yet-generated",
+  "next_step": "not-yet-generated",
+  "reentry_condition": "not-yet-generated",
+  "listener_status": "not-yet-generated",
+  "current_gate_pack": "docs/mainline/CURRENT_GATE_PACK.md",
+  "recovery_mode": "not-yet-generated",
+  "prompt_archive_status": "not-yet-generated"
+}

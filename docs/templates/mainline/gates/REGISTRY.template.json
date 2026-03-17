@@ -1,0 +1,18 @@
+{
+  "version": "{{INITIAL_GATE_REGISTRY_VERSION}}",
+  "active_scientific_gate": "{{INITIAL_ACTIVE_SCIENTIFIC_GATE_ID}}",
+  "active_engineering_gates": {{INITIAL_ACTIVE_ENGINEERING_GATE_IDS_JSON}},
+  "gates": {
+    "{{INITIAL_ACTIVE_SCIENTIFIC_GATE_ID}}": {
+      "type": "scientific",
+      "enabled": true,
+      "status": "active",
+      "stage": "{{INITIAL_ACTIVE_STAGE}}",
+      "depends_on": {{INITIAL_ACTIVE_GATE_DEPENDS_ON_JSON}},
+      "definition_file": "docs/mainline/gates/scientific/{{INITIAL_ACTIVE_SCIENTIFIC_GATE_ID}}.md",
+      "version": "{{INITIAL_ACTIVE_GATE_VERSION}}",
+      "supersedes": [],
+      "replaced_by": []
+    }
+  }
+}

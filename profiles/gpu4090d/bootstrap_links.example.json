@@ -1,0 +1,8 @@
+{
+  "required_paths": [
+    "runs",
+    "outputs",
+    "weights",
+    "data"
+  ]
+}

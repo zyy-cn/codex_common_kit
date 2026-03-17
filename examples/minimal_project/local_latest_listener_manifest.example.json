@@ -1,0 +1,69 @@
+{
+  "name": "example-local-latest-listener",
+  "remote_host": "gpu4090d",
+  "poll_seconds": 120,
+  "report_path": "./local_listener_latest.txt",
+  "state_json_path": "./local_listener_state.json",
+  "watch": {
+    "all_exist": [
+      "/home/yourname/code/example_project_runner/codex/example_eval/state/compare.done"
+    ],
+    "fail_if_any_exist": [
+      "/home/yourname/code/example_project_runner/codex/example_eval/state/compare.failed"
+    ]
+  },
+  "sync_files": [
+    {
+      "remote": "/home/yourname/code/example_project_runner/docs/mainline/STATUS.md",
+      "local": "./synced/STATUS.md"
+    },
+    {
+      "remote": "/home/yourname/code/example_project_runner/docs/mainline/reports/phase_gate_latest.txt",
+      "local": "./synced/phase_gate_latest.txt"
+    },
+    {
+      "remote": "/home/yourname/code/example_project_runner/docs/mainline/reports/acceptance_latest.txt",
+      "local": "./synced/acceptance_latest.txt"
+    },
+    {
+      "remote": "/home/yourname/code/example_project_runner/docs/mainline/reports/evidence_latest.txt",
+      "local": "./synced/evidence_latest.txt"
+    },
+    {
+      "remote": "/home/yourname/code/example_project_runner/docs/mainline/reports/training_watch_latest.txt",
+      "local": "./synced/training_watch_latest.txt"
+    },
+    {
+      "remote": "/home/yourname/code/example_project_runner/docs/mainline/CURRENT_LOOP_BRIEF.md",
+      "local": "./synced/CURRENT_LOOP_BRIEF.md"
+    },
+    {
+      "remote": "/home/yourname/code/example_project_runner/docs/mainline/loop_state_latest.json",
+      "local": "./synced/loop_state_latest.json"
+    },
+    {
+      "remote": "/home/yourname/code/example_project_runner/docs/mainline/CURRENT_GATE_PACK.md",
+      "local": "./synced/CURRENT_GATE_PACK.md"
+    },
+    {
+      "remote": "/home/yourname/code/example_project_runner/docs/mainline/recovery/RECOVERY_SUMMARY.md",
+      "local": "./synced/RECOVERY_SUMMARY.md"
+    },
+    {
+      "remote": "/home/yourname/code/example_project_runner/docs/mainline/reports/prompt_used_latest.md",
+      "local": "./synced/prompt_used_latest.md"
+    },
+    {
+      "remote": "/home/yourname/code/example_project_runner/docs/mainline/gates/REGISTRY.json",
+      "local": "./synced/REGISTRY.json"
+    },
+    {
+      "remote": "/home/yourname/code/example_project_runner/docs/mainline/gates/active_gate.json",
+      "local": "./synced/active_gate.json"
+    },
+    {
+      "remote": "/home/yourname/code/example_project_runner/docs/mainline/gates/history/gate_change_log.md",
+      "local": "./synced/gate_change_log.md"
+    }
+  ]
+}

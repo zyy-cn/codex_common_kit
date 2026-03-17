@@ -1,0 +1,28 @@
+{
+  "name": "example-train-watch",
+  "scientific_gate": "S1",
+  "engineering_gates": ["E1"],
+  "poll_seconds": 120,
+  "working_dir": "../..",
+  "report_path": "../../docs/mainline/reports/training_watch_latest.txt",
+  "state_json_path": "./training_watch_state.json",
+  "watch": {
+    "all_exist": [
+      "../../codex/example_task/output/final_metrics.json"
+    ],
+    "all_contains": [
+      {
+        "path": "../../codex/example_task/output/train.log",
+        "pattern": "training finished"
+      }
+    ],
+    "stale_after_minutes": 90
+  },
+  "on_complete_commands": [
+    "echo 'pull logs or checkpoints here'",
+    "echo 'run canonical evaluation or report generation here'"
+  ],
+  "on_fail_commands": [
+    "echo 'notify or dump diagnostics here'"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "REMOTE_HOST_ALIAS": "gpu4090d",
+  "REMOTE_REPO_DIR": "/home/yourname/code/project_runner",
+  "REMOTE_VERIFY_WRAPPER_NAME": "remote_verify_project.sh",
+  "CONDA_SH_PATH": "~/software/miniconda3/etc/profile.d/conda.sh",
+  "CONDA_ENV_NAME": "projectenv",
+  "PYTHONPATH_ENTRY": "/home/yourname/code/project_runner",
+  "PUSH_ROUTE_ALIAS": "github-via-gpu"
+}
